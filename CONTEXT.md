@@ -29,3 +29,11 @@ A Dictation started by double-tapping the Talk key. It keeps recording after the
 **Talk key**:
 The single key that starts every Dictation. Right Option by default, set in config.
 _Avoid_: hotkey, trigger
+
+**Overlay**:
+The small floating panel at the bottom of the screen during a Dictation: a live waveform, a status line ("Talk now", "Recording", "Transcribing"), a check button that stops and sends, and an X button that cancels. It never takes keyboard focus.
+_Avoid_: popup, HUD, widget
+
+**Paste outcome**:
+What the app could tell about where the cleaned text went: Confirmed (the focused field changed by the dictation's length), Failed (no text field, or nothing changed), or Unknown (the app could not be checked). Failed keeps the text in the Overlay with a Copy button; Unknown shows "Pasted?" with Copy for 4 seconds.
+_Avoid_: paste result, insert status
