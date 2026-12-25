@@ -1,0 +1,3 @@
+# Dictation lifecycle is a pure state machine
+
+A Dictation is interrupted from many directions (Esc, the 5-minute cap, a second Talk key press, a late transcription result), so we put every lifecycle rule in one pure function, `step(state, event) -> (state, effects)`, and make the Recorder, Transcriber, Cleanup pass, paster, Overlay and history plain adapters that only carry out effects and report results back as events. We rejected components wired by callbacks (each one would have to know whether it is still wanted) and one sequential async function per Dictation (interrupts break into the middle of it). Every non-idle state carries the Dictation's id, so a result that arrives after a cancel is dropped by the machine and no adapter needs cancel logic.

@@ -41,3 +41,11 @@ _Avoid_: paste result, insert status
 **Personal dictionary**:
 The user's list of words that must be spelled their way (names, products, jargon). Both the Transcriber and the Cleanup pass are given it.
 _Avoid_: vocabulary, glossary, word list
+
+**Dictation machine**:
+The single place that decides what a Dictation does next. It takes the current state and one event and returns the new state and the effects to carry out.
+_Avoid_: controller, manager, orchestrator
+
+**Effect**:
+A command the Dictation machine returns for an adapter to carry out, such as start recording or paste text. Adapters report back only through events.
+_Avoid_: action, side effect, task
