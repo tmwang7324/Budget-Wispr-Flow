@@ -15,3 +15,17 @@ _Avoid_: draft, output
 **Cleanup pass**:
 One LLM call that turns the Raw transcript into the text that gets typed: drops filler words, fixes punctuation, applies spoken corrections like "scratch that". If it fails, the Raw transcript is typed instead.
 _Avoid_: post-processing, polish, rewrite
+
+**Dictation**:
+One recording from start to typed text. It is either a Hold dictation or a Locked dictation.
+_Avoid_: session, take, utterance
+
+**Hold dictation**:
+A Dictation that records while the Talk key is held and ends when it is released.
+
+**Locked dictation**:
+A Dictation started by double-tapping the Talk key. It keeps recording after the key is released.
+
+**Talk key**:
+The single key that starts every Dictation. Right Option by default, set in config.
+_Avoid_: hotkey, trigger
