@@ -37,3 +37,7 @@ _Avoid_: popup, HUD, widget
 **Paste outcome**:
 What the app could tell about where the cleaned text went: Confirmed (the focused field changed by the dictation's length), Failed (no text field, or nothing changed), or Unknown (the app could not be checked). Failed keeps the text in the Overlay with a Copy button; Unknown shows "Pasted?" with Copy for 4 seconds.
 _Avoid_: paste result, insert status
+
+**Personal dictionary**:
+The user's list of words that must be spelled their way (names, products, jargon). Both the Transcriber and the Cleanup pass are given it.
+_Avoid_: vocabulary, glossary, word list
