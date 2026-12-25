@@ -11,3 +11,7 @@ _Avoid_: STT engine, recognizer, speech service
 **Raw transcript**:
 The text exactly as the Transcriber returns it, before any cleanup.
 _Avoid_: draft, output
+
+**Cleanup pass**:
+One LLM call that turns the Raw transcript into the text that gets typed: drops filler words, fixes punctuation, applies spoken corrections like "scratch that". If it fails, the Raw transcript is typed instead.
+_Avoid_: post-processing, polish, rewrite
